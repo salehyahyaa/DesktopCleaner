@@ -9,7 +9,6 @@ A macOS Quick Action that removes loose files from your Desktop homepage in one 
 - or this tool to work correctly, macOS must allow execution through Finder.
 - You must enable your IDE Finder permissions, this will be asked of you the first time you run script
 - If not configured properly, the script may run but perform no actions.
----
 
 
 ## Overview
@@ -21,7 +20,7 @@ When triggered:
 - Does not delete anything inside folders  
 - Sends files to Trash  
 - Can optionally empty Trash (see Optional section)
----
+
 
 ## Features
 - 1 click cleanup via right-click → Quick Actions → Clean Desktop.
@@ -29,14 +28,14 @@ When triggered:
 - Removes Desktop clutter instantly  
 - Uses Trash by default (recoverable)  
 - Native macOS Quick Action integration  
----
+
 
 ## How It Works
 - Right click Desktop  
 - Select: Quick Actions → Clean Desktop  
 - Script executes in the background  
 - Loose files are moved to Trash (or automatically deletes trash bin)  
----
+
 
 
 ## How to Install
@@ -103,14 +102,14 @@ DesktopCleaner/
 ├── requirements.txt
 ├── .gitignore
 ```
----
+
 
 ## Optional: Automatic Trash Deletion
 If you dont want the loose files to simootounaly be deleted from your trash bin then remove the following from src/main.py
 ```
 subprocess.run(["osascript", "-e", 'tell application "Finder" to empty trash'])
 ```
----
+
 
 ## License
 MIT License
